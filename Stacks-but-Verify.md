@@ -1,4 +1,3 @@
-# Welcome to the stacks_but_verify wiki!
 
 This is designed to be a community driven effort to add notes on current risks of tokens and protocols in the Stacks ecosystem.
 
