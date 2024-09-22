@@ -25,7 +25,10 @@ No direct reference of audit? No institutional trust.
 
 ### 2. Is the full report published? 
 Ok, that's the next step: Let's assume they have a badge saying the protocol is audited, but is the full report public?
-Sometimes smaller components were audited 2 years ago and the protocol just kept the badge. The more transparency the better.
+Sometimes there's a public PDF from smaller components that were audited 2 years ago, while the current active version is not published (or not audited?) while the protocol just kept the badge. 
+
+We of course understand that sometimes you need to execute the recommendations from the Audit, but the public version should include all contracts currently in used by the mainnet version of the App.
+The more transparency the better.
 
 ### 3. Are there pending actions or suggestions?
 An Audit is never a once and done exercise... it's a kick-off for improvements. Ideally you want to see comments around any suggestion made by the auditors.
