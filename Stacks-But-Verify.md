@@ -36,7 +36,12 @@ Is the protocol a true P2P DEX or are they providing services? Is so, are they l
 
 
 ## Reputational Trust
-
+Ok, let's say you are either satisfied with the Institutional Trust (or with the lack thereof), moving to Reputation.
+This is usually the simple one to explain: do you trust the guys behind the counter? 
+Is it a DOXXED team that's grinding forever and has never exploited the community?
+### 1. Do I know them?
+### 2. Do I know someone who know them?
+### 3. Do they have onchain history?
 
 ## Operational Trust
 
