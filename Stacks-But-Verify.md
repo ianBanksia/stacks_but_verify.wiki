@@ -17,6 +17,23 @@ You don't need to trust every restaurant owner to do the right thing, you'll loo
 
 In the Crypto space, this is expressed by audits from reputable companies and partnerships with larger players. People will easily buy something from Binance or Coinbase, for e.g., cause they trust Binance to do their due diligence. 
 
+To translate that into a real scenario, here are a few steps you can take to analyse any protocol:
+### 1. From the main protocol page, how hard it's to find the Audits?
+Open the main page, "Cmd+F" "Audit". 
+Does it highlight a badge or take to a gitbook or sorts? Great! Dive into it.
+No direct reference of audit? No institutional trust.
+
+### 2. Is the full report published? 
+Ok, that's the next step: Let's assume they have a badge saying the protocol is audited, but is the full report public?
+Sometimes smaller components were audited 2 years ago and the protocol just kept the badge. The more transparency the better.
+
+### 3. Are there pending actions or suggestions?
+An Audit is never a once and done exercise... it's a kick-off for improvements. Ideally you want to see comments around any suggestion made by the auditors.
+
+### 4. Terms of use
+This one is also a good hint.
+Is the protocol a true P2P DEX or are they providing services? Is so, are they liable for any assets on their custody?
+
 
 ## Reputational Trust
 
