@@ -43,14 +43,29 @@ Ok, let's say you are either satisfied with the Institutional Trust (or with the
 This is usually the simple one to explain: do you trust the guys behind the counter? 
 Is it a DOXXED team that's grinding forever and has never exploited the community?
 ### 1. Do I know them?
+
+
 ### 2. Do I know someone who knows them?
 ### 3. Do they have on-chain history?
 
 ## Operational Trust
+Here is where things can get heated. Let's say you trust someone, but do you trust them to code what they are promising?
+Are there any proper developer behind the scenes or is just some high-skilled marketer using ChatGPT?
+
+Then of course, there are degrees to it according to the complexity of what's being build.
+You don't necessarily need to have a tech genius to create a NFT contract or a launchpad for SIP-010 tokens, but add Bitcoin script or more advanced DeFi concepts and things can get real messy real fast.
 
 ### 1. Do I trust this team to delivery at the highest level?
 ### 2. Do they have enough money to have a full time staff as a caretaker?
+After a smart-contract is deployed, most of the applications become service providers. 
+
+
 ### 3. Do they have decent response time on discord/console support tickets?
+Another side effect of being a service provider is that not everyone will be happy all the time.
+And that's ok, things go wrong. 
+
+How does the team deal with it? Have you ever open a ticket or spoken to someone who had a problem with them before?
+
 
 # VERIFY
 Ability to verify is the beauty of Crypto!
