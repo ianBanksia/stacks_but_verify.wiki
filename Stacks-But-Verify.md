@@ -78,3 +78,13 @@ Problems will arise when:
 ## 1. Not everything is onchain:
 ## 2. Heaps of admin function:
 ## 3. Dynamic calls:
+## 4. Where is the yield coming from?
+This is a good one.
+
+For my simple mind that always seek to classify, good projects in Crypto either DERIVE value or CREATE value.
+
+Then, borrowing and adapting words from the past:
+"All good projects are alike, each bad project is bad in its own way"
+
+If the project is not CREATING or DERIVING value, you are most likely getting rekt. 
+(many ways that can happen... to elaborate "rob Peter to pay Paul" pyramid models, imaginary baseless tokens (points, energy, eggs) to traditional rug-and-pull.
