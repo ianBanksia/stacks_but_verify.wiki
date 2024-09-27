@@ -82,6 +82,14 @@ Problems will arise when:
 This is a good one.
 
 For my simple mind that always seek to classify, good projects in Crypto either DERIVE value or CREATE value.
+- Derived value:
+Bitcoin derives value from energy;
+STX derives value from the Bitcoin burned in the POX;
+Memecoins derive value from attention (and limit/anchor that using STX);
+
+- Created value:
+Art creates value;  
+Equity tokens are onchain representation of created value;
 
 Then, borrowing and adapting words from the past:
 "All good projects are alike, each bad project is bad in its own way"
