@@ -56,6 +56,12 @@ Then of course, there are degrees to it according to the complexity of what's be
 You don't necessarily need to have a tech genius to create a NFT contract or a launchpad for SIP-010 tokens, but add Bitcoin script or more advanced DeFi concepts and things can get real messy real fast.
 
 ### 1. Do I trust this team to delivery at the highest level?
+Sure they know how to talk on spaces, but do they know how to code?
+Do they have enough runway to keep the lights going and not treat this as a side project?
+Have the team pivoted in the last year and left users in the dark? 
+
+All relationships need trust. As in life, better ask the questions before committment.
+
 ### 2. Do they have enough money to have a full time staff as a caretaker?
 After a smart-contract is deployed, most of the applications become service providers. 
 Does the team have enough experience leading with live customer facing applications?
@@ -67,7 +73,7 @@ Another side effect of being a service provider is that not everyone will be hap
 And that's ok, things go wrong. 
 
 How does the team deal with it? Have you ever open a ticket or spoken to someone who had a problem with them before?
-
+Do they put the protocol before the users or made everyone whole?
 
 # VERIFY
 Ability to verify is the beauty of Crypto!
@@ -76,8 +82,37 @@ Clarity code will execute what was written to do. Always.
 
 Problems will arise when:
 ## 1. Not everything is onchain:
+This one can be hard to identify, but it's always worth checking the docs and understand how the money flows and what steps will happen offchain. 
+
+There are certain tasks (such as cross chain bridges) that will always require certain level of trust.
+But there's also an intent for simplicity and decentralisation vs control and centralisation that can be analised.
+
+For example:
+- are they bridged tokens free of admin functions?
+- are they transparent on their processes?
+- is there a way of verify on chain the validity of the off chain steps?
+
+There's always a way to be more transparent.
+
 ## 2. Heaps of admin function:
+Moving to another example, a DEX swap function.
+Certain tasks are necessary to have an admin, such as setting % fees (or price for a stable coins).
+
+But here is a list of tasks for you to ask your favourite DEX before using their platform, so you understand your risks:
+- Can you move user funds (or automatically migrate LPs)? 
+- Can you stop/start trading on your contract? 
+- Can you ban wallets from trading? 
+- Can you limit or flag transactions of higher amount for a review?
+
+
 ## 3. Dynamic calls:
+Ok, this one may be debatable, but happy to be proven wrong.
+Clarity is not designed for dynamic calls. 
+It is a non-Turing-complete language, and that's a safety feature.
+
+There are workarounds and some of them in use by DEXes and DAOs, to allow more flexibility in their operation.
+This will always came with a security tradeoff attached to it. 
+
 ## 4. Where is the yield coming from?
 This is a good one.
 
